@@ -1,0 +1,16 @@
+venv/
+.venv/
+.git/
+.gitignore
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/.adk/
+**/*.db
+.env
+sa-key.json
+*-key.json
+full_traceback.json
+deployment_metadata.json
+deployment_metadata.json.lock
+.DS_Store

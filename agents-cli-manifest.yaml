@@ -1,0 +1,13 @@
+acli_version: 1.5.0
+agent_directory: adk_agent
+base_template: adk
+create_params:
+  agent_gateway: false
+  agent_guidance_filename: GEMINI.md
+  cicd_runner: skip
+  deployment_target: agent_runtime
+  is_a2a: false
+  session_type: none
+language: python
+name: tv_guide_assistant
+region: asia-south1

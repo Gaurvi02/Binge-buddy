@@ -1,0 +1,11 @@
+mcp>=1.0.0
+google-adk>=1.18.0
+google-cloud-aiplatform>=1.126.1
+python-dotenv>=1.0.0
+google-auth>=2.0.0
+requests>=2.31.0
+cryptography>=42.0.0
+tzdata>=2024.1
+opentelemetry-instrumentation-google-genai
+opentelemetry-instrumentation-vertexai
+opentelemetry-exporter-otlp-proto-http

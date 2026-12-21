@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.adk/
+*.db
+sa-key.json
+*-key.json
+full_traceback.json
+deployment_metadata.json
+deployment_metadata.json.lock
+.DS_Store
